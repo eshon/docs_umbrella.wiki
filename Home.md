@@ -12,4 +12,8 @@ _Note: This wiki focuses on `go-filecoin`. For questions about the Filecoin Proj
 * **Error: “go-filecoin” is damaged and can’t be opened. You should move it to the Trash." (MacOS) <br />**
 This is due to Mac's default protection settings. On MacOS before Sierra, go to `System Preferences > Security & Privacy > General`. Select `Allow apps downloaded from: Anywhere`. (Allowing the individual application doesn't work.)
 
+```sh
+> etst
+```
+
 ### Downloading and building from source
